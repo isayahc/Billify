@@ -427,3 +427,14 @@ and, when the answer is no:
 > **What exactly does the finance team need to review?**
 
 The end goal is not to replace the finance operator. It is to make routine invoices disappear into automation while concentrating human attention on the invoices where money is actually at risk.
+
+## Team
+
+- **Jo Zhu**: Project lead. Originated the idea, defined the product and the demo flow the team built toward, built the interactive prototype, and led the pitch.
+- **Isayah Culbertson**: Backend: invoice checks, server, storage, and tests.
+- **caoqingyuCS**: PDF reading with Claude and the expense workflow.
+- **You Song Hou**: Dashboard UI and the Chrome extension.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
